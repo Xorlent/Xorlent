@@ -40,7 +40,7 @@ Available via Arduino Library Manager and the [PlatformIO registry](https://regi
 | **[ESP32_WS2812B](https://github.com/Xorlent/ESP32_WS2812B)** | Ultra-light WS2812B LED library (ESP32 RMT) | 1.0.5 | MIT |
 | **[SAMD21_WS2812B](https://github.com/Xorlent/SAMD21_WS2812B)** | Ultra-light WS2812B LED library for SAMD21 | 1.0.5 | MIT |
 | **[ESP32-EasyWolfSSL](https://github.com/Xorlent/ESP32-EasyWolfSSL)** | Simple Arduino wrapper for wolfSSL on ESP32 | 1.0.0 | GPL-3.0 |
-| **[ESP32AI Voice Command](https://github.com/Xorlent/ESP32AI)** | On-device voice commands via I2S mic + Cloudflare Workers AI | 1.0.3 | MIT |
+| **[ESP32AI Voice Command](https://github.com/Xorlent/ESP32AI)** | Voice commands via I2S mic + Cloudflare Workers AI | 1.0.3 | MIT |
 
 ## Featured Projects
 

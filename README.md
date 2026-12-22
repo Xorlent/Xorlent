@@ -75,6 +75,7 @@ Available via Arduino Library Manager and the [PlatformIO registry](https://regi
 | **[Vaydeer-9-Key-Programmer](https://github.com/Xorlent/Vaydeer-9-Key-Programmer)** | CLI USB-HID programmer for the Vaydeer 9-key pad (Go, cross-platform). |
 | **[Easy-Cisco-Backup](https://github.com/Xorlent/Easy-Cisco-Backup)** | The simplest Cisco IOS backup tool. |
 | **[ESP32-Boards](https://github.com/Xorlent/ESP32-Boards)** | ESP32-based custom PCBs. |
+| **[ESP32P4 Voice](https://github.com/Xorlent/ESP32P4-Voice)** | ESP32-P4 on-board voice to text engine using Cactus Whistle. |
 
 ---
 
